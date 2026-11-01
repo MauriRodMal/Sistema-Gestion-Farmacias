@@ -1,0 +1,37 @@
+﻿
+@model EC.Categoria
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Crear nueva categoría</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.CatCod)
+        @Html.EditorFor(model => model.CatCod, new { htmlAttributes = new { @class = "form-control" } })
+        @Html.ValidationMessageFor(model => model.CatCod, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.CatNom)
+        @Html.EditorFor(model => model.CatNom, new { htmlAttributes = new { @class = "form-control" } })
+        @Html.ValidationMessageFor(model => model.CatNom, "", new { @class = "text-danger" })
+    </div>
+
+    <div class="form-actions">
+        <input type="submit" value="Guardar" class="btn btn-default" />
+    </div>
+}
+
+<p>
+    @Html.ActionLink("Volver al listado", "FormCategoriaListar")
+</p>

@@ -1,0 +1,44 @@
+﻿
+@model EC.Categoria
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Eliminar categoría</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+<h3>¿Está seguro de que desea eliminar esta categoría?</h3>
+
+<div>
+    <h4>Detalles de la categoría</h4>
+    <hr />
+
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.CatCod)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.CatCod)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.CatNom)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.CatNom)
+        </dd>
+    </dl>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-actions no-color">
+            <input type="submit" value="Eliminar" class="btn btn-danger" />
+            |
+            @Html.ActionLink("Volver al listado", "FormCategoriaListar", "Categoria")
+        </div>
+    }
+</div>

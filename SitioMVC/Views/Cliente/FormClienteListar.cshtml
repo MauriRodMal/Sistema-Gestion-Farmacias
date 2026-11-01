@@ -1,0 +1,87 @@
+﻿@model IEnumerable<EC.Cliente>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Listado de clientes</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+<p class="text-danger">@TempData["Mensaje"]</p>
+
+<p>
+    @Html.ActionLink("Crear cliente", "FormAltaCliente")
+</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-actions no-color">
+        @Html.TextBox("nombre", null, new { @class = "form-control", placeholder = "Nombre del cliente" })
+        <input type="submit" value="Filtrar" class="btn btn-default" />
+    </div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.CliCi)</th>
+            <th>@Html.DisplayNameFor(model => model.CliNom)</th>
+            <th>@Html.DisplayNameFor(model => model.CliNumTar)</th>
+            <th>@Html.DisplayNameFor(model => model.CliTel)</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (EC.Cliente unC in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => unC.CliCi)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => unC.CliNom)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => unC.CliNumTar)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => unC.CliTel)
+                    </td>
+                    <td>
+                        @Html.ActionLink("Modificar", "FormModificarCliente", new { CliCi = unC.CliCi })
+
+                        |
+
+                        <form action="@Url.Action("EliminarCliente", "Cliente")"
+                              method="post"
+                              style="display:inline;">
+
+                            @Html.AntiForgeryToken()
+
+                            <input type="hidden" name="CliCi" value="@unC.CliCi" />
+
+                            <button type="submit"
+                                    class="btn btn-link"
+                                    style="padding:0; vertical-align:baseline;"
+                                    onclick="return confirm('¿Está seguro de que desea eliminar este cliente?');">
+                                Eliminar
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="5">No hay clientes para mostrar.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+```

@@ -1,0 +1,67 @@
+﻿
+@model EC.Articulo
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Datos completos del artículo</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+<div>
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtCod)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtCod)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtNom)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtNom)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtTipo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtTipo)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtTam)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtTam)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtPre)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtPre)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.ArtFechVen)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.ArtFechVen)
+        </dd>
+
+        <dt>
+            Categoría
+        </dt>
+        <dd>
+            @(Model.ArtCatCod != null ? Model.ArtCatCod.CatNom : "Sin categoría")
+        </dd>
+    </dl>
+</div>
+
+<p>
+    @Html.ActionLink("Volver al listado", "ListadoInteractivoArticulos")
+</p>

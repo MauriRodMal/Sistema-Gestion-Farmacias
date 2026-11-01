@@ -1,0 +1,109 @@
+﻿@model IEnumerable<EC.Venta>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Seguimiento de ventas</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <table class="table">
+        <tr>
+            <td>
+                <label for="FechVen">Fecha:</label>
+                @Html.TextBox("FechVen", "", new { @type = "date", @class = "form-control" })
+            </td>
+            <td>
+                <label for="estado">Estado:</label>
+                @Html.DropDownList("estado", (SelectList)ViewBag.Estado, "Seleccionar", new { @class = "form-control" })
+            </td>
+            <td>
+                <input type="submit" value="Filtrar" class="btn btn-default" />
+            </td>
+            <td>
+                @Html.ActionLink("Limpiar", "FormVentasListar", null, new { @class = "btn btn-default" })
+            </td>
+        </tr>
+    </table>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.VenNum)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VenFec)
+            </th>
+            <th>
+                Cliente
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VenMon)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VenDir)
+            </th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (EC.Venta venta in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => venta.VenNum)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => venta.VenFec)
+                    </td>
+                    <td>
+                        @(venta.VenCliCi != null ? venta.VenCliCi.CliNom : "Sin cliente")
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => venta.VenMon)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => venta.VenDir)
+                    </td>
+                    <td>
+                        @{
+                            var ultimoHistorial = venta.ListaHisEst != null
+                                ? venta.ListaHisEst.LastOrDefault()
+                                : null;
+                        }
+
+                        @(ultimoHistorial != null && ultimoHistorial.VenEst != null
+                            ? ultimoHistorial.VenEst.EstNom
+                            : "Sin estado")
+                    </td>
+                    <td>
+                        @Html.ActionLink(
+                            "Cambiar estado",
+                            "CambiarEstado",
+                            "Venta",
+                            new { venta.VenNum },
+                            null
+                        )
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="7">No hay ventas para mostrar.</td>
+            </tr>
+        }
+    </tbody>
+</table>

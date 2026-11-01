@@ -1,0 +1,74 @@
+﻿
+@model IEnumerable<EC.Articulo>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Artículos por Cliente</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+@if (Model != null && Model.Any())
+{
+    <table class="table">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtCod)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtNom)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtTipo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtTam)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtPre)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ArtFechVen)
+            </th>
+            <th>
+                Categoría
+            </th>
+        </tr>
+
+        @foreach (EC.Articulo item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtCod)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtNom)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtTipo)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtTam)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtPre)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtFechVen)
+                </td>
+                <td>
+                    @(item.ArtCatCod != null ? item.ArtCatCod.CatNom : "Sin categoría")
+                </td>
+            </tr>
+        }
+    </table>
+}
+else if (String.IsNullOrWhiteSpace(ViewBag.Mensaje as string))
+{
+    <p>No hay artículos para mostrar.</p>
+}
+
+<p>
+    @Html.ActionLink("Volver al listado", "ListadoCompleto", "Cliente")
+</p>

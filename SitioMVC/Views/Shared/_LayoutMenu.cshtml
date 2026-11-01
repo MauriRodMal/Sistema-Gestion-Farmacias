@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@(ViewBag.Title ?? "Gestión de Farmacias") - Gestión de Farmacias</title>
+
+    <link href="~/Content/Site.css" rel="stylesheet" type="text/css" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <script src="~/Scripts/modernizr-2.8.3.js"></script>
+</head>
+<body>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                @Html.ActionLink("Cerrar Sesion", "Deslogueo", "Empleado", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Categorias", "FormCategoriaListar", "Categoria", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Articulos", "FormArticulosListar", "Articulo", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Clientes", "FormClienteListar", "Cliente", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Agregar Venta", "FormAgregarVenta", "Venta", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Seguimiento de Ventas", "FormVentasListar", "Venta", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Listado Int Clientes", "ListadoCompleto", "Cliente", new { area = "" }, new { @class = "navbar-brand" })
+                @Html.ActionLink("Listado Int Articulos", "ListadoInteractivoArticulos", "Articulo", new { area = "" }, new { @class = "navbar-brand" })
+            </div>
+        </div>
+    </div>
+
+    <div class="container body-content">
+        @RenderBody()
+
+        <hr />
+
+        <footer>
+            <p>&copy; @DateTime.Now.Year - Gestión de Farmacias</p>
+        </footer>
+    </div>
+
+    <script src="~/Scripts/jquery-3.4.1.min.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>

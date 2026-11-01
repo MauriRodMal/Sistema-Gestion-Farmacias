@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Este archivo se usa en el proceso de publicación y empaquetado del proyecto web. Para personalizar el comportamiento de este proceso,
+edite el archivo MSBuild. Visite https://go.microsoft.com/fwlink/?LinkID=208121 para obtener más información. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword />
+    <_PublishTargetUrl>http://localhost/SitioMvc</_PublishTargetUrl>
+    <History>True|2025-03-10T21:54:24.6747954Z;True|2025-03-09T09:45:28.3670022-03:00;True|2025-03-09T09:30:36.2294357-03:00;True|2025-03-09T09:24:58.6041189-03:00;True|2025-03-09T09:17:08.6320180-03:00;True|2025-03-08T21:07:59.7325001-03:00;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/EC.dll">
+      <publishTime>03/09/2025 09:17:08</publishTime>
+    </File>
+    <File Include="bin/EC.pdb">
+      <publishTime>03/09/2025 09:17:08</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Helpers.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Mvc.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Razor.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Webpages.Deployment.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Webpages.Razor.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Webpages.resources.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/Logica.dll">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/Logica.pdb">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/Persistencia.dll">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/Persistencia.pdb">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/SitioMVC.dll">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/SitioMVC.pdb">
+      <publishTime>03/10/2025 18:54:20</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Webpages.Deployment.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Webpages.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Web.Webpages.Razor.dll">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.js">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.js">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.10.2.min.map">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.6.2.js">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Articulo/ArticulosCli.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Articulo/DatosCompletos.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Articulo/FormAgregarArticulo.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Articulo/FormArticulosListar.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Articulo/FormConsultarArticulo.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Articulo/FormEliminarArticulo.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Articulo/FormModificarArticulo.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Articulo/ListadoInteractivoArticulos.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Categoria/FormCategoriaConsultar.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Categoria/FormCategoriaEliminar.cshtml">
+      <publishTime>03/07/2025 11:42:12</publishTime>
+    </File>
+    <File Include="Views/Categoria/FormCategoriaListar.cshtml">
+      <publishTime>03/05/2025 20:12:02</publishTime>
+    </File>
+    <File Include="Views/Categoria/FormCategoriaNuevo.cshtml">
+      <publishTime>03/07/2025 11:42:12</publishTime>
+    </File>
+    <File Include="Views/Categoria/FormCategoriasModificar.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Cliente/FormAltaCliente.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Cliente/FormClienteBuscar.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Cliente/FormClienteListar.cshtml">
+      <publishTime>03/07/2025 10:07:18</publishTime>
+    </File>
+    <File Include="Views/Cliente/FormModificarCliente.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Cliente/ListadoCompleto.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Empleado/Ingresar.cshtml">
+      <publishTime>03/05/2025 20:21:40</publishTime>
+    </File>
+    <File Include="Views/Home/Index.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Shared/_LayoutMenu.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/Venta/FormAgregarDetalleVenta.cshtml">
+      <publishTime>03/09/2025 08:32:00</publishTime>
+    </File>
+    <File Include="Views/Venta/FormAgregarVenta.cshtml">
+      <publishTime>03/08/2025 19:37:04</publishTime>
+    </File>
+    <File Include="Views/Venta/FormAltaError.cshtml">
+      <publishTime>03/07/2025 11:59:12</publishTime>
+    </File>
+    <File Include="Views/Venta/FormAltaExito.cshtml">
+      <publishTime>03/05/2025 20:26:56</publishTime>
+    </File>
+    <File Include="Views/Venta/FormVentasListar.cshtml">
+      <publishTime>03/07/2025 09:51:12</publishTime>
+    </File>
+    <File Include="Views/Venta/VentasArt.cshtml">
+      <publishTime>03/08/2025 19:32:20</publishTime>
+    </File>
+    <File Include="Views/Venta/VentasCli.cshtml">
+      <publishTime>03/08/2025 19:29:48</publishTime>
+    </File>
+    <File Include="Views/web.config">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>01/01/1980 01:00:00</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>03/10/2025 18:54:22</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

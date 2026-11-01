@@ -1,0 +1,93 @@
+﻿
+@model IEnumerable<EC.Articulo>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Listado de artículos</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+<p>
+    @Html.ActionLink("Crear", "FormAgregarArticulo")
+</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        @Html.TextBox("nombre", null, new { @class = "form-control", placeholder = "Buscar por nombre" })
+        <input type="submit" value="Filtrar" class="btn btn-default" />
+    </div>
+}
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtCod)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtNom)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtPre)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtTam)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtTipo)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtFechVen)
+        </th>
+        <th>
+            Categoría
+        </th>
+        <th>
+            Acciones
+        </th>
+    </tr>
+
+    @if (Model != null && Model.Any())
+    {
+        foreach (EC.Articulo Articulo in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtCod)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtNom)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtPre)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtTam)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtTipo)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => Articulo.ArtFechVen)
+                </td>
+                <td>
+                    @(Articulo.ArtCatCod != null ? Articulo.ArtCatCod.CatNom : "Sin categoría")
+                </td>
+                <td>
+                    @Html.ActionLink("Modificar", "FormModificarArticulo", new { Articulo.ArtCod }) |
+                    @Html.ActionLink("Borrar", "FormEliminarArticulo", new { Articulo.ArtCod })
+                </td>
+            </tr>
+        }
+    }
+    else
+    {
+        <tr>
+            <td colspan="8">No hay artículos para mostrar.</td>
+        </tr>
+    }
+</table>

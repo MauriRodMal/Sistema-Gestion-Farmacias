@@ -1,0 +1,11 @@
+﻿@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Falló el alta de la venta</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+<div>
+    @Html.ActionLink("Volver", "FormAgregarVenta", null, new { @class = "btn btn-default" })
+</div>

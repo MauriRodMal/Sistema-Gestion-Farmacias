@@ -1,0 +1,67 @@
+﻿@model IEnumerable<EC.Cliente>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Listado interactivo de clientes</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-actions no-color">
+        @Html.TextBox("nombre", null, new { @class = "form-control", placeholder = "Nombre del cliente" })
+        <input type="submit" value="Filtrar" class="btn btn-default" />
+    </div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.CliNom)
+            </th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (EC.Cliente cliente in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => cliente.CliNom)
+                    </td>
+                    <td>
+                        @Html.ActionLink(
+                            "Ventas del cliente",
+                            "VentasCli",
+                            "Venta",
+                            new { cliente.CliCi },
+                            null
+                        )
+                        |
+                        @Html.ActionLink(
+                            "Artículos del cliente",
+                            "ArticulosCli",
+                            "Articulo",
+                            new { cliente.CliCi },
+                            null
+                        )
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="2">No hay clientes para mostrar.</td>
+            </tr>
+        }
+    </tbody>
+</table>

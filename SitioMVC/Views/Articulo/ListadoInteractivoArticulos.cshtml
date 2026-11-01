@@ -1,0 +1,62 @@
+﻿
+@model IEnumerable<EC.Articulo>
+
+@{
+    Layout = "~/Views/Shared/_LayoutMenu.cshtml";
+}
+
+<h2>Listado interactivo de artículos</h2>
+
+<p class="text-danger">@ViewBag.Mensaje</p>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-inline">
+        <div class="form-group">
+            <label for="nombre">Nombre:</label>
+            @Html.TextBox("nombre", "", new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            <label for="ArticuloCat">Categoría del artículo:</label>
+            @Html.DropDownList("ArticuloCat", (SelectList)ViewBag.ListaAC, new { @class = "form-control" })
+        </div>
+
+        <input type="submit" value="Filtrar" class="btn btn-default" />
+
+        @Html.ActionLink("Limpiar filtros", "ListadoInteractivoArticulos", null, new { @class = "btn btn-default" })
+    </div>
+}
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.ArtNom)
+        </th>
+        <th>Acciones</th>
+    </tr>
+
+    @if (Model != null && Model.Any())
+    {
+        foreach (EC.Articulo item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ArtNom)
+                </td>
+                <td>
+                    @Html.ActionLink("Datos completos", "DatosCompletos", new { item.ArtCod }) |
+                    @Html.ActionLink("Venta de artículos", "VentasArt", "Venta", new { item.ArtCod }, null)
+                </td>
+            </tr>
+        }
+    }
+    else
+    {
+        <tr>
+            <td colspan="2">No hay artículos para mostrar.</td>
+        </tr>
+    }
+</table>
